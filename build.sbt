@@ -48,7 +48,7 @@ libraryDependencies ++= {
 libraryDependencies ++= Seq(
   // testing
   "org.scalatest" %% "scalatest" % "3.2.19" % Test,
-  "org.sangria-graphql" %% "sangria" % "4.2.20" % Test
+  "org.sangria-graphql" %% "sangria" % "4.2.22" % Test
 )
 
 Test / testOptions += Tests.Argument(TestFrameworks.ScalaTest, "-oF")
